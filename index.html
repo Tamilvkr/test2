@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Figma UI</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <section class="menubar">
+        <div class="navbar">
+            <div class="left">
+                <img src="logo.png" alt="Logo">
+                <h1>ElegantInteriors</h1>
+            </div>
+
+            <div class="nav-center hide">
+                <div class="link">
+                    <a href="#">Home</a>
+                    <a href="#">About</a>
+                    <select><option>Resources</option></select>
+                    <a href="#">Contact</a>
+                </div>
+                <div class="btn">
+                    <button>Login</button>
+                    <button class="btn2">Get Started</button>
+                </div>
+            </div>
+
+            <div class="right">
+                <i class="fa-solid fa-list"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 1 -->
+    <section class="page1">
+        <div class="title">
+            <h1>Sophisticated Designs<br>for Modern Living</h1>
+        </div>
+        <div class="descript">
+            <p>Elegant Designs, Exceptional Results,<br>Elevating Your Home’s Aesthetic.</p>
+        </div>
+        <div class="btn">
+            <button>Get Started <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+    </section>
+
+    <!-- HERO IMAGES -->
+    <section class="hero-image">
+        <div class="left-img">
+            <img src="left-hero.png" alt="Left Hero">
+        </div>
+        <div class="right-img">
+            <img src="right-hero.png" alt="Right Hero">
+        </div>
+    </section>
+
+    <!-- Client Section -->
+    <section class="client">
+        <h1>What Our Clients Say</h1>
+        <p>Our clients rave about the transformation of their spaces, highlighting our attention to detail and creative flair.</p>
+        <div class="client-images">
+            <img src="Member Card.png" alt="Member Card 1">
+            <img src="Member Card (1).png" alt="Member Card 2">
+            <img src="Member Card (2).png" alt="Member Card 3">
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="page4">
+        <h1>Our Services</h1>
+        <p>We offer bespoke interior design solutions tailored to your needs, ensuring every space is both beautiful and functional.</p>
+        <div class="service">
+            <img src="Testimonial Card.png" alt="Service 1">
+            <img src="Testimonial Card (1).png" alt="Service 2">
+            <img src="Testimonial Card (2).png" alt="Service 3">
+        </div>
+    </section>
+
+    <!-- Demo -->
+    <section class="page5">
+        <h1>Watch Our Demo</h1>
+        <p>Explore our demo video to see our design solutions in action.</p>
+        <div class="content">
+            <img src="Video Placeholder.png" alt="Demo Video">
+            <div class="detail">
+                <h2>Facebook</h2>
+                <p>Watch our demo video to experience our design solutions firsthand. This showcases our commitment to quality and attention to detail. Get a clear understanding of how our services can transform your space.</p>
+                <h3>John Carter</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="contact-text">
+            <h5>Contact Us</h5>
+            <h2>Ready to start your design journey?</h2>
+            <p>Contact us today to discuss your ideas and needs. Our team is here to provide personalized solutions and expert advice. Let’s bring your vision to life with a consultation tailored just for you.</p>
+            <form class="contact-form">
+                <input type="text" placeholder="Name" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Please type your message here..." required></textarea>
+                <button type="submit">Send message</button>
+            </form>
+        </div>
+        <div class="contact-image">
+            <img src="Container.png" alt="Main Chair" class="main">
+            <img src="Contact V20 (4).png" alt="Background Chair" class="background">
+        </div>
+    </section>
+
+<script>
+    document.querySelector(".right").onclick = () => {
+        document.querySelector(".nav-center").classList.toggle("hide");
+    };
+</script>
+</body>
+</html>

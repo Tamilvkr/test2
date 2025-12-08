@@ -1,0 +1,334 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap');
+
+/* ---------- GENERAL ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'DM Sans', sans-serif;
+}
+
+html, body {
+    overflow-x: hidden; /* Prevent horizontal scroll */
+}
+
+body {
+    color: #2e2e48;
+    line-height: 1.6;
+}
+
+/* ---------- NAVBAR ---------- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 5%;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.left img {
+    width: 32px;
+    height: 32px;
+}
+
+.left h1 {
+    font-size: 30px;
+}
+
+.nav-center {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    transition: all 0.3s ease-in-out;
+}
+
+.nav-center a {
+    text-decoration: none;
+    color: black;
+}
+
+.nav-center .btn button {
+    margin: 0 8px;
+    padding: 8px 20px;
+    border-radius: 16px;
+    border: 1px solid #D4D2E3;
+    background: white;
+}
+
+.btn2 {
+    background: #A9BE66 !important;
+    border: none !important;
+    color: white;
+}
+
+.right {
+    display: none;
+    cursor: pointer;
+    font-size: 23px;
+}
+
+select {
+    border: none;
+    outline: none;
+}
+
+/* ---------- PAGE 1 ---------- */
+.page1 {
+    text-align: center;
+    padding: 60px 5%;
+}
+
+.page1 h1 {
+    font-size: 42px;
+    margin-top: -25px;
+}
+
+.page1 p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.page1 button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border-radius: 20px;
+    background: #A9BE66;
+    color: white;
+    border: none;
+}
+
+/* ---------- HERO IMAGES ---------- */
+.hero-image {
+    position: relative;
+    width: 100%;
+    height: 600px;
+}
+
+.left-img, .right-img {
+    position: absolute;
+    top: 50px;
+}
+
+.left-img {
+    left: 5%;
+    z-index: 2;
+}
+
+.right-img {
+    right: 5%;
+    z-index: 1;
+    margin-top: -50px;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+}
+
+
+/* ---------- CLIENT ---------- */
+.client {
+    margin-top:250px;
+    text-align: center;
+    padding: 60px 5%;
+}
+
+.client-images {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 25px;
+    justify-items: center;
+}
+
+.client-images img {
+    width: 100%;
+    max-width: 280px;
+}
+
+/* ---------- SERVICES ---------- */
+.page4 {
+    /*margin-top: 200px;*/
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.service {
+    margin-top: 30px;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.service img {
+    width: 100%;
+    max-width: 300px;
+}
+
+/* ---------- DEMO ---------- */
+.page5 {
+    width: 100%;
+    padding: 80px 5%;
+    text-align: center;
+}
+
+.page5 h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.page5 > p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 50px;
+}
+
+.page5 .content {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.page5 img {
+    width: 100%;
+    max-width: 550px;
+    border-radius: 20px;
+}
+
+.page5 .detail {
+    width: 100%;
+    max-width: 450px;
+    text-align: left;
+}
+
+/* ---------- CONTACT ---------- */
+.contact-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 80px 5%;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.contact-text {
+    max-width: 500px;
+}
+
+.contact-text h5 {
+    font-size: 14px;
+    color: #6c6d8c;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.contact-text h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.contact-text p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    color: #6c6d8c;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 12px;
+    background-color: #f5f6ff;
+    font-size: 16px;
+}
+
+.contact-form textarea {
+    resize: none;
+    height: 120px;
+}
+
+.contact-form button {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 12px;
+    background-color: #a3b86c;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.contact-image {
+    position: relative;
+    width: 100%;
+    max-width: 700px;
+}
+
+.contact-image img.main {
+    width: 100%;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.contact-image img.background {
+    position: absolute;
+    top: -50px;
+    left: 400px;
+    width: 380px;
+    /*border-radius: 25px;*/
+    z-index: -1;
+    height: 720px;
+}
+
+/* ---------- MEDIA QUERIES ---------- */
+
+/* Tablet / Mobile adjustments */
+@media(max-width: 992px) {
+    .nav-center { 
+        position: absolute;
+       /*top: 100%; */
+       right: 0; 
+       flex-direction: column;
+       padding: 20px; 
+      border: 1px solid #D4D2E3;
+       background: #fff;
+        z-index: 999;
+         }
+    .hide {
+     display: none;
+      }
+    .right { 
+        display: block;
+         }
+    .nav-center .link
+         {
+            display: flex;
+            flex-direction: column;
+         }
+}
+
+@media(max-width: 768px) {
+    .hero-image { 
+        display: flex;
+     flex-direction: column;
+      align-items: center;
+       justify-content: center; 
+       height: auto; 
+       padding: 20px 0; 
+       gap: 20px; 
+   }
+    .
+
+
